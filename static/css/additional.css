@@ -1,0 +1,1727 @@
+/* Login */
+.account .account-box .formBox .form-group .form-control.eamil-lnk, .account .account-box .formBox .form-group .form-control.pass-lnk {
+  padding-left: 40px !important;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content h6 a:hover {
+  color: #a52019 !important;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .servicesBox .services-content .contentBox ul.company-info li a {
+  color: #a52019;
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .servicesBox .services-content .contentBox ul.company-info li a:hover {
+    color: #a52019;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: none;
+  }
+
+  ul#requst-box-content-inner {
+    width: 100%;
+    background: #a52019 !important;
+    padding: 10px 0;
+    border-radius: 5px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li a {
+    background: #9f9f9f !important;
+    color: #fff;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li figure {
+    background: #9f9f9f !important;
+  }
+
+  ul#requst-box-content-inner li a.active {
+    background: #646464 !important;
+    color: white;
+  }
+
+  .sub-table ul#requst-box-content-inner li a.active {
+    color: white !important;
+    border-bottom: none
+  }
+
+  .sub-table ul#requst-box-content-inner li a {
+    color: white !important;
+    text-decoration: none;
+    padding: 5PX;
+  }
+
+  .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #9f9f9f !important;
+    color: white;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox ul.nav li a.active {
+    color: #a52019 !important;
+    border-color: #9f9f9f !important;
+  }
+
+  /* Color */
+  .green-color {
+    color: #79c913 !important;
+  }
+
+  .green-bg {
+    background-color: #79c913 !important;
+  }
+
+  .btn-primary {
+    color: #fff !important;
+    background-color: #a52019 !important;
+    border-color: #862525 !important
+  }
+
+  .btn-outline-primary {
+    color: #a52019 !important;
+    border-color: #a52019 !important;
+  }
+
+    .btn-outline-primary:hover {
+      color: #fff !important;
+      background-color: #a52019 !important;
+      border-color: #a52019 !important;
+    }
+
+  a {
+    color: #a52019;
+  }
+
+  /* Side bar */
+  .f2f-main .f2f-sidebar-menu ul li a, .f2f-main .f2f-sidebar-menu ul li a.active {
+    color: #fff;
+  }
+
+  .f2f-main .f2f-sidebar-menu {
+    background-color: #646464;
+  }
+
+  /* Attendee dorpdown */
+  header ul.top-menu > li .dropdown ul.dropdown-menu {
+    left: auto !important;
+    right: 0 !important;
+    width: auto !important;
+  }
+
+  /* Icons */
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li {
+    display: inline-flex;
+    vertical-align: middle;
+    align-items: center;
+  }
+
+    .icon-color, .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li em {
+      color: #9f9f9f !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li em {
+      font-size: 30px;
+      margin-right: 10px;
+      margin-left: 10px;
+      width: 35px;
+    }
+
+  #Packages .table tbody th:first-child {
+    text-transform: capitalize;
+  }
+
+  /* Meeting lines */
+  /* .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox:before {
+    content: "";
+    width: 2px;
+    height: 90%;
+    position: absolute;
+    background: #d4dee6;
+    left: 67px;
+    top: 10%;
+} */
+  /* .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox::before {
+    content: "";
+    width: 2px;
+    height: 100%;
+    position: absolute;
+    background: #d4dee6;
+    left: 67px;
+    top: 10%;
+}
+ */
+  /* .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox::after {
+    content: "";
+    width: 2px;
+    height: 100%;
+    position: absolute;
+    background: #d4dee6;
+    left: 4%;
+}
+ */
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox {
+    overflow: hidden;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox {
+      border-bottom: 0px solid #d4dee6;
+      position: relative;
+    }
+
+      .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox::after {
+        content: "";
+        border-bottom: 1px solid #d4dee6;
+        width: calc(100% - 71px);
+        letter-spacing: 0;
+        width: 104%;
+        height: 2px;
+        background: #d4dee6;
+        position: absolute;
+        bottom: 0;
+        left: -43px;
+      }
+
+      .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox::after {
+        content: "";
+        letter-spacing: 0;
+        width: 104%;
+        height: 2px;
+        background: #d4dee6;
+        position: absolute;
+        bottom: 0;
+        left: -43px;
+      }
+
+      .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox > div:not(:last-child) {
+        border-bottom: 1px dashed #d4dee6;
+        padding-bottom: 10px;
+      }
+
+      .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox > div {
+        padding: 10px 0 30px 0;
+      }
+
+      .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox h4 {
+        padding: 15px 0 0 0;
+      }
+
+  /* attendee Location and Time */
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .location span {
+    color: #003964;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  /* attendee pakage */
+  .package-slider-content > * {
+    color: white;
+    margin: 0;
+  }
+
+  /* attendee event detail */
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-logo img {
+    object-fit: contain;
+    height: 100% !important;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-text p {
+    color: #003964;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 24px 0 0;
+    line-height: 1.8;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .dates h5 {
+    margin: 0 auto;
+    right: 0;
+    left: 0;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .dates h5 span {
+      padding-right: 5px;
+    }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox h4 {
+    color: #354052;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li h6 {
+    color: #354052;
+    font-size: 14px;
+  }
+
+  .panelist-main {
+    /* display: flex; */
+  }
+
+  .panelist {
+    position: relative;
+    left: 40px;
+  }
+
+    .panelist ul {
+      /* flex-wrap: wrap; */
+      padding: 20px 0 !important;
+    }
+
+      .panelist ul li {
+        position: relative;
+      }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox .panelist ul li {
+    /* flex: 1 1 100%; */
+  }
+
+  .panelist ul li:not(:first-child) {
+    left: 20px;
+  }
+
+  .panelist ul li i {
+    font-size: 24px !important;
+    text-align: center;
+  }
+
+  /* Attendee panel Event details, Bookmark screen */
+  /* User box */
+  .user-box .row.sb-user-head {
+    align-items: center;
+  }
+
+    .user-box .row.sb-user-head .col-lg-2.col-md-4.col-sm-4 {
+      display: flex;
+      justify-content: space-evenly;
+    }
+
+      .user-box .row.sb-user-head .col-lg-2.col-md-4.col-sm-4 i {
+        font-size: 1.5rem;
+      }
+
+  .user-card {
+    padding: 10px;
+    text-align: center;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    transition: ease 0.3s 0.1s;
+  }
+
+    .user-card:hover {
+      transform: scale(1.02);
+      transition: ease 0.3s 0.1s;
+      box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .user-card h2 {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 1em;
+      line-height: 2em;
+      color: #646464;
+    }
+
+    .user-card a {
+      padding: 10px;
+      font-size: 0.8em;
+      box-sizing: border-box;
+      display: inline-block;
+      background: #FFFFFF;
+      border: 1px solid #a52019;
+      border-radius: 2px;
+      transition: ease 0.2s 0.1s;
+    }
+
+      .user-card a:hover {
+        background: #a52019;
+        color: #FFFFFF;
+        padding: 10px;
+        font-size: 0.8em;
+        border-radius: 2px;
+        box-sizing: border-box;
+        display: inline-block;
+      }
+
+    .user-card.active {
+      padding: 10px;
+      text-align: center;
+      background: #646464;
+      box-shadow: 0px 4px 44px rgba(0, 0, 0, 0.09);
+      border-radius: 4px;
+    }
+
+      .user-card.active h2 {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1em;
+        color: #FFFFFF;
+        line-height: 2em;
+      }
+
+      .user-card.active a, div#myTabContent a.btn-primary {
+        background: #a52019;
+        color: #FFFFFF;
+        padding: 10px;
+        font-size: 0.8em;
+        border-radius: 2px;
+        box-sizing: border-box;
+        display: inline-block;
+        transition: ease 0.2s 0.1s;
+      }
+
+        .user-card.active a:hover, div#myTabContent a.btn-primary:hover {
+          padding: 10px;
+          font-size: 0.8em;
+          box-sizing: border-box;
+          display: inline-block;
+          background: #FFFFFF;
+          color: #a52019;
+          border: 1px solid #a52019;
+          border-radius: 2px;
+        }
+
+      /* new tab design */
+      .user-card.active img {
+        max-width: 150px;
+        max-height: 150px;
+        width: 150px;
+        object-fit: contain;
+      }
+
+    .user-card img {
+      max-width: 150px;
+      max-height: 150px;
+      margin: 0 auto;
+    }
+
+  .profile-tabs {
+    margin: 0 25px;
+  }
+
+  .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs {
+    padding: 0;
+    margin-bottom: 25px;
+    background: #a52019;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+  }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a.active {
+      background: #646464;
+    }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a {
+      padding: 20px;
+      border: none;
+      color: #ffffff !important;
+      transition: ease 0.1s 0.1s;
+    }
+
+      .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a:hover {
+        transition: ease 0.1s 0.1s;
+      }
+
+      .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a:hover {
+        color: #ffffff !important;
+      }
+
+  .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs {
+    border: 0px;
+    border-radius: 5px;
+  }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li:first-child a {
+      border-top-left-radius: 4px;
+      border-bottom-left-radius: 4px;
+    }
+
+  /* end */
+  /* New design tab panel */
+  #myTabContent #Profiles > div > table tbody tr:first-child td {
+    border-top: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(1) i {
+    color: #a52019;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(2) {
+    color: #a52019;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(3), #myTabContent #Profiles > div > table tbody tr td:nth-child(3) i, #myTabContent #Profiles > div > table tbody tr td:nth-child(3) a {
+    color: #646464;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  /* End */
+  /* Tab Content */
+  .profile-sidebar .delegate-profile .profile-tabs .nav-tabs {
+    margin-bottom: 20px;
+  }
+
+  /* Company Profile */
+  .sb-company-profile-tab-sect1 {
+    text-align: center;
+  }
+
+    .sb-company-profile-tab-sect1 a {
+      margin-top: 20px;
+      width: 100%;
+    }
+
+  .row.sb-company-profile-tab-sect1 .col-lg-9.col-md-8.col-sm-8 h1 {
+    font-family: Poppins;
+    font-size: 1.47em;
+    font-weight: 600;
+    line-height: 1.2em;
+    letter-spacing: 0em;
+    text-align: left;
+  }
+
+  .row.sb-company-profile-tab-sect1 .col-lg-9.col-md-8.col-sm-8 p {
+    font-family: Poppins;
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.5em;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #797979;
+  }
+
+  .sb-company-profile-tab-sect2 table tr td:nth-child(1) {
+    color: #212529;
+  }
+
+  .sb-company-profile-tab-sect2 table tr td:nth-child(2) {
+    font-family: Poppins;
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 1.4em;
+    letter-spacing: 0em;
+    text-align: left;
+    color: #a52019;
+  }
+
+  .sb-company-profile-tab-sect2 table tr td:nth-child(3) {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1em;
+    line-height: 1.4em;
+  }
+
+    .sb-company-profile-tab-sect2 table tr td:nth-child(3) i {
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.2em;
+      padding: 5px;
+      transition: ease 0.1s 0.1s;
+    }
+
+      .sb-company-profile-tab-sect2 table tr td:nth-child(3) i:hover {
+        color: #fff;
+        border-radius: 20px;
+        transition: ease 0.1s 0.1s;
+      }
+
+  /* Connection */
+  .row.connection-inner-card.m-0 .light, .row.connection-inner-card.m-0 .dark {
+    margin-bottom: 0;
+  }
+
+  .row.connection-inner-card.m-0 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    align-items: center;
+    border-bottom: 1px solid #DADADA;
+  }
+
+    .row.connection-inner-card.m-0 > div:first-child {
+      padding-left: 0;
+    }
+
+    .row.connection-inner-card.m-0 .light {
+      font-size: 0.8em;
+      line-height: 2.5em;
+      font-weight: 400;
+      color: #797979;
+    }
+
+      .row.connection-inner-card.m-0 .light i {
+        color: #a52019;
+        padding-right: 10px;
+      }
+
+    .row.connection-inner-card.m-0 .dark, .row.connection-inner-card.m-0 .dark a {
+      font-size: 1em;
+      font-weight: 500;
+      line-height: 1.4em;
+      color: #646464;
+      padding: 5px;
+      padding-left: 0;
+      padding-right: 20px;
+    }
+
+      .row.connection-inner-card.m-0 .dark a:hover {
+        color: #a52019;
+      }
+
+      .row.connection-inner-card.m-0 .dark i {
+        padding-right: 10px;
+      }
+
+  .connection-card .col-lg-10.col-md-9.col-sm-8 .col-lg-6 {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    flex: 0 0 48%;
+  }
+
+  /* Notes */
+  .profile-sidebar .delegate-profile .profile-tabs ul#myInnerTab.nav-tabs li {
+    padding-bottom: 10px;
+    padding-right: 20px;
+  }
+
+  /* Personal Notes */
+  div#Personal-notes textarea.form-control + div.row {
+    align-items: center;
+  }
+
+  textarea#personal-notes-textarea {
+    height: 15em;
+    resize: none;
+    padding: 10px;
+    display: inline-block;
+    margin: 0 0 20px 0;
+  }
+
+  div#Personal-notes textarea.form-control + div.row p {
+    margin: 0;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 0.8em;
+    line-height: 0.8em;
+    color: #797979;
+  }
+
+  div#Personal-notes textarea.form-control + div.row div:nth-child(2) {
+    text-align: right;
+  }
+
+  div#Personal-notes textarea.form-control + div.row .btn {
+    background: #646464;
+    display: inline-block;
+    border-radius: 2px;
+    transition: ease 0.1s 0.1s;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1em;
+    line-height: 1.4em;
+    color: #FFFFFF;
+  }
+
+    div#Personal-notes textarea.form-control + div.row .btn:hover {
+      transform: scale(1.05);
+      transition: ease 0.1s 0.1s;
+    }
+
+  div#Personal-notes .form-group {
+    margin: 0;
+  }
+
+  /* Meeting Notes */
+  div#Meeting-notes {
+    background: #76767612;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+  }
+
+  .row.meeting-notes-card {
+    padding: 0 1em;
+  }
+
+    .row.meeting-notes-card > div {
+      padding: 1em;
+    }
+
+      .row.meeting-notes-card > div img {
+        border-radius: 4px;
+      }
+
+      .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row div:first-child {
+        border-right: 1px solid #DADADA;
+      }
+
+      .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row {
+        padding: 10px 0;
+        position: relative;
+        padding-right: 20px;
+      }
+
+        .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row.bb::after {
+          content: "";
+          position: absolute;
+          width: calc(100% - 40px);
+          left: 20px;
+          height: 1px;
+          bottom: 0;
+          margin: 0 auto;
+          background: #DADADA;
+        }
+
+        .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row div {
+          padding: 10px;
+          padding-left: 16px;
+        }
+
+          .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row div strong {
+            color: #a52019;
+            font-family: 'Poppins';
+            font-style: normal;
+            font-weight: 500;
+            font-size: 0.8em;
+            line-height: 1em;
+          }
+
+          .row.meeting-notes-card > div.col-lg-8.col-md-7.col-sm-6 .row div p {
+            color: #646464;
+            font-family: 'Poppins';
+            font-style: normal;
+            font-weight: 500;
+            font-size: 0.8em;
+            line-height: 1em;
+            margin-bottom: 4px;
+          }
+
+      .row.meeting-notes-card > div h3 {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 600;
+        font-size: 1.8em;
+        color: #646464;
+        margin: 0;
+      }
+
+    .row.meeting-notes-card .row a {
+      display: inline-block;
+    }
+
+    .row.meeting-notes-card > div a {
+      display: inline-block;
+      border-radius: 4px;
+    }
+
+  /* Nav buttons */
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between {
+    margin: 0 25px;
+    padding: 20px 0;
+  }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next {
+      background: #646464;
+      padding: 5px 15px;
+      border-radius: 2em;
+      transition: ease 0.1s 0.1s;
+      box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+    }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev:hover, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next:hover {
+        transform: scale(1.05);
+        transition: ease 0.1s 0.1s;
+        box-shadow: 0px 4px 24px rgb(0 0 0 / 37%);
+      }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev i {
+        font-size: 3em;
+        color: #fff;
+        margin-right: 6px;
+      }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next i {
+        font-size: 3em;
+        color: #fff;
+        margin-left: 6px;
+      }
+
+  /* End */
+  /* Bookmark tab design */
+  .bookmark {
+    padding: 10px 0;
+  }
+
+  .bookmark-tabs {
+    margin: 0 25px;
+    display: block;
+  }
+
+    .bookmark-tabs #myTab.nav-tabs {
+      padding: 10px 0;
+      margin-bottom: 10px;
+      background: #a52019;
+      box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+      border-radius: 4px;
+    }
+
+      .bookmark-tabs #myTab.nav-tabs li a.active {
+        background: #646464;
+        padding: 10px 20px;
+      }
+
+      .bookmark-tabs #myTab.nav-tabs li a {
+        padding: 10px 20px;
+        border: none;
+        color: #ffffff !important;
+        transition: ease 0.1s 0.1s;
+      }
+
+        .bookmark-tabs #myTab.nav-tabs li a:hover {
+          transition: ease 0.1s 0.1s;
+        }
+
+        .bookmark-tabs #myTab.nav-tabs li a:hover {
+          color: #ffffff !important;
+        }
+
+    .bookmark-tabs #myTab.nav-tabs {
+      border: 0px;
+      border-radius: 5px;
+    }
+
+      .bookmark-tabs #myTab.nav-tabs li:first-child a {
+        border-top-left-radius: 4px;
+        border-bottom-left-radius: 4px;
+      }
+
+    .bookmark-tabs .nav-tabs li {
+      padding: 0 0 0 0;
+      box-sizing: border-box;
+      display: inline-block;
+    }
+
+  /* end */
+  /* Bookmark tab panel content */
+  #myTabContent #Profiles > div > table tbody tr:first-child td {
+    border-top: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(1) i {
+    color: #a52019;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(2) {
+    color: #a52019;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(3), #myTabContent #Profiles > div > table tbody tr td:nth-child(3) i, #myTabContent #Profiles > div > table tbody tr td:nth-child(3) a {
+    color: #646464;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  /* bookmark profile card */
+  .bookmark .row div:first-child {
+    padding-left: 0;
+  }
+
+  .bookmark .row {
+    margin: 0;
+  }
+
+    .bookmark .row div h3 {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 600;
+      font-size: 1.5em;
+      line-height: 1.2em;
+      color: #646464;
+      margin-bottom: 1em;
+    }
+
+    .bookmark .row div p strong {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      font-size: 1.2em;
+      line-height: 1em;
+      color: #9f9f9f;
+    }
+
+    .bookmark .row div p {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 0.8em;
+      line-height: 1.1em;
+      color: #797979;
+    }
+
+    .bookmark .row div {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+  .row.bookmark-remove a.btn.btn-outline-primary {
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+  .row.bookmark-remove a.btn.btn-link {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1em;
+    line-height: 1.5em;
+    text-decoration-line: underline;
+    color: #646464;
+  }
+
+  .bookmark .row div .bookmark-notes {
+    background: #f7f7f7;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    height: 100%;
+    padding: 10px;
+  }
+
+  .bookmark .row.bookmark-contnet {
+    margin-bottom: 20px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    padding: 10px;
+  }
+
+    .bookmark .row.bookmark-contnet img {
+      max-height: 200px;
+      min-height: 80px;
+    }
+
+  .bookmark .bookmark-suggessions div.sb-user-card div .user-card {
+    padding: 20px;
+  }
+
+  .bookmark-suggessions .row {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .bookmark .bookmark-suggessions div.sb-user-card div {
+    padding: 10px;
+    padding-top: 0;
+  }
+
+  /* End */
+  /* Nav buttons */
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between {
+    margin: 0 25px;
+    padding: 20px 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .delegatesBox .formBox .form-group .form-control {
+    padding: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group select.select-search {
+    background-color: #fff !important;
+    color: #003964;
+    border: 1px solid #d4dee6;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 14px;
+    background: url(../images/serarch-dropdown-icon.png);
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    -webkit-appearance: none;
+    outline: none;
+    width: 100%;
+    letter-spacing: 1px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .delegatesBox {
+  }
+
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next {
+    background: #646464;
+    padding: 10px;
+    border-radius: 2em;
+    transition: ease 0.1s 0.1s;
+    box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+  }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev:hover, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next:hover {
+      transform: scale(1.05);
+      transition: ease 0.1s 0.1s;
+      box-shadow: 0px 4px 24px rgb(0 0 0 / 37%);
+    }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev i {
+      font-size: 3em;
+      color: #fff;
+      margin-right: 6px;
+    }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next i {
+      font-size: 3em;
+      color: #fff;
+      margin-left: 6px;
+    }
+
+  /* End */
+  /* tabbed panel start */
+  /* new tab design */
+  .profile-tabs {
+    margin: 0 25px;
+  }
+
+  .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs, .event-tabs .profile-tabs #myTab.nav-tabs {
+    padding: 0;
+    margin-bottom: 10px;
+    background: #a52019;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+  }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a.active, .event-tabs .profile-tabs #myTab.nav-tabs li a.active {
+      background: #646464;
+    }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a, .event-tabs .profile-tabs #myTab.nav-tabs li a {
+      padding: 10px 20px;
+      border: none;
+      color: #ffffff !important;
+      transition: ease 0.1s 0.1s;
+    }
+
+      .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a:hover, .event-tabs .profile-tabs #myTab.nav-tabs li a:hover {
+        transition: ease 0.1s 0.1s;
+      }
+
+      .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li a:hover, .event-tabs .profile-tabs #myTab.nav-tabs li a:hover {
+        color: #ffffff !important;
+      }
+
+  .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs, .event-tabs .profile-tabs #myTab.nav-tabs {
+    border: 0px;
+    border-radius: 5px;
+  }
+
+    .profile-sidebar .delegate-profile .profile-tabs #myTab.nav-tabs li:first-child a, .event-tabs .profile-tabs #myTab.nav-tabs li:first-child a {
+      border-top-left-radius: 4px;
+      border-bottom-left-radius: 4px;
+    }
+
+  .event-tabs #myTab.nav-tabs {
+    padding: 0;
+    margin-bottom: 10px;
+    background: #a52019;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+  }
+
+    .event-tabs #myTab.nav-tabs li a.active {
+      background: #646464;
+      padding: 10px 20px;
+    }
+
+    .event-tabs #myTab.nav-tabs li a {
+      padding: 10px 20px;
+      border: none;
+      color: #ffffff !important;
+      transition: ease 0.1s 0.1s;
+    }
+
+      .event-tabs #myTab.nav-tabs li a:hover {
+        transition: ease 0.1s 0.1s;
+      }
+
+      .event-tabs #myTab.nav-tabs li a:hover {
+        color: #ffffff !important;
+      }
+
+  .event-tabs #myTab.nav-tabs {
+    border: 0px;
+    border-radius: 5px;
+  }
+
+    .event-tabs #myTab.nav-tabs li:first-child a {
+      border-top-left-radius: 4px;
+      border-bottom-left-radius: 4px;
+    }
+
+  .event-tabs .nav-tabs li {
+    padding: 20px 0;
+    box-sizing: border-box;
+    display: inline-block;
+  }
+
+  .event-tabs .account {
+    width: 100%;
+  }
+
+  .event-tabs .vue-daterange-picker[data-v-1ebd09d2] {
+    width: 100%;
+    text-align: left;
+  }
+
+  div#Sponsor .account .account-box .formBox .form-group a:hover {
+    color: #ffffff;
+  }
+
+  .event-tabs div#myTabContent {
+    padding: 0;
+    background: #fff;
+  }
+
+  /* end */
+  /* New design tab panel */
+  .tab-pane .account .account-box {
+    margin: 0 auto;
+    width: 511px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #d4dee6;
+    position: relative;
+    padding: 0;
+    text-align: center;
+    margin-top: 0 !important;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr:first-child td {
+    border-top: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(1) i {
+    color: #a52019;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(2) {
+    color: #a52019;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  #myTabContent #Profiles > div > table tbody tr td:nth-child(3), #myTabContent #Profiles > div > table tbody tr td:nth-child(3) i, #myTabContent #Profiles > div > table tbody tr td:nth-child(3) a {
+    color: #9f9f9f;
+    font-size: 1em;
+    font-weight: 500;
+  }
+
+  /* End */
+  /* Nav buttons */
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between {
+    margin: 0 25px;
+    padding: 20px 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .delegatesBox .formBox .form-group .form-control {
+    padding: 5px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group select.select-search {
+    background-color: #fff !important;
+    color: #003964;
+    border: 1px solid #d4dee6;
+    border-radius: 4px;
+    padding: 5px;
+    font-size: 14px;
+    background: url(../images/serarch-dropdown-icon.png);
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    -webkit-appearance: none;
+    outline: none;
+    width: 100%;
+    letter-spacing: 1px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .delegatesBox {
+  }
+
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next {
+    background: #646464;
+    padding: 10px;
+    border-radius: 2em;
+    transition: ease 0.1s 0.1s;
+    box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+  }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev:hover, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next:hover {
+      transform: scale(1.05);
+      transition: ease 0.1s 0.1s;
+      box-shadow: 0px 4px 24px rgb(0 0 0 / 37%);
+    }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev i {
+      font-size: 3em;
+      color: #fff;
+      margin-right: 6px;
+    }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next i {
+      font-size: 3em;
+      color: #fff;
+      margin-left: 6px;
+    }
+
+  /* End */
+  /* Nav buttons */
+  .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between {
+    margin: 0 25px;
+    padding: 10px 0;
+  }
+
+    .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next {
+      background: #a52019;
+      padding: 5px 15px;
+      border-radius: 2em;
+      transition: ease 0.1s 0.1s;
+      box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+      color: white
+    }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev:hover, .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next:hover {
+        transform: scale(1.05);
+        transition: ease 0.1s 0.1s;
+        box-shadow: 0px 4px 24px rgb(0 0 0 / 37%);
+      }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-prev i {
+        font-size: 3em;
+        color: #fff;
+        margin-right: 6px;
+      }
+
+      .profile-sidebar .delegate-profile .nav-btn.d-flex.justify-content-between a.nav-next i {
+        font-size: 3em;
+        color: #fff;
+        margin-left: 6px;
+      }
+
+  /* End */
+  /* Search list end */
+  /* tabbed event detail page */
+  .company-tabs.event-tabs #myTab.nav-tabs {
+    padding: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox.sticky-top {
+    top: 93px;
+    z-index: 97;
+    border: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox {
+    padding: 0;
+    background: transparent;
+    margin-bottom: 0;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .formBox {
+      padding: 10px;
+      background: #646464;
+      border-radius: 5px;
+      box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+    }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs div#myTabContent.tab-content {
+    padding: 0;
+    background: transparent;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox h4 {
+    color: #fff;
+    margin: 0;
+    font-size: 1.2em;
+    padding-left: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .row {
+    align-items: center;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .row input.btn {
+      padding: 5px 4em;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .row a.advanced {
+      color: #fff;
+      padding: 10px 20px;
+      margin: 0;
+    }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .sorting div {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0;
+    padding-top: 10px;
+    background: #f1f5f8;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .sorting p {
+    padding: 0 10px;
+    margin: 0;
+    margin-bottom: 10px;
+    font-weight: 300;
+    font-size: 12px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .sorting div .form-group {
+    padding: 0;
+    margin-bottom: 10px;
+    border: 0;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .sorting div .form-group select.select-search {
+      padding: 3px 20px;
+      border: 1px solid #e1e1e1;
+      border-radius: 5px;
+      color: #003964;
+      background: #fff;
+      font-weight: 400;
+      font-size: 12px;
+    }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group {
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .table-responsive .table thead tr th input {
+    margin: 0 10px;
+  }
+
+  /* End */
+  /* Meeting notepad page */
+  .bookmark.meeting-notepad {
+    padding: 20px 0 0;
+  }
+
+    .bookmark.meeting-notepad .row.bookmark-contnet {
+      margin: 0;
+    }
+
+  .meeting-notepad-top.meeting-notepad {
+    margin-top: 10px;
+  }
+
+  .bookmark .row div.button-div {
+    align-items: center;
+    flex-direction: row;
+  }
+
+    .bookmark .row div.button-div .bookmark-remove a {
+      padding: 10px 5em;
+    }
+
+  @media only screen and ( max-width: 1440px) {
+    .bookmark .row div.button-div .bookmark-remove a {
+      padding: 10px 2em;
+    }
+  }
+
+  .meeting-notepad .row.bookmark-remove a.btn.btn-outline-primary {
+    padding: 5px;
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .formBox .form-group input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .formBox .form-group {
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .formBox div#collapseExample {
+    margin-top: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .formBox .form-group select.select-search {
+    background-color: #fff !important;
+    color: #003964;
+    border: 1px solid #d4dee6;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 14px;
+    background: url(../images/serarch-dropdown-icon.png);
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    -webkit-appearance: none;
+    outline: none;
+    width: 100%;
+    letter-spacing: 1px;
+  }
+
+  .company-tabs.event-tabs #myTab.nav-tabs {
+    padding: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox.sticky-top {
+    top: 93px;
+    z-index: 97;
+    border: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox {
+    padding: 0;
+    background: transparent;
+    margin-bottom: 0;
+  }
+
+.searchBox .formBox {
+  padding: 10px;
+  background: #646464;
+  border-radius: 5px;
+  box-shadow: 0px 4px 24px rgb(0 0 0 / 15%);
+}
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs div#myTabContent.tab-content {
+    padding: 0;
+    background: transparent;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox h4 {
+    color: #fff;
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .row {
+    align-items: center;
+  }
+
+    .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .row input.btn {
+      padding: 5px 5em;
+    }
+
+    .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .row a.advanced {
+      color: #fff;
+      padding: 1em;
+      margin: 0;
+    }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .sorting div {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0;
+    padding-top: 10px;
+    background: #f1f5f8;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .sorting p {
+    padding: 0 10px;
+    margin: 0;
+    margin-bottom: 10px;
+    font-weight: 300;
+    font-size: 12px;
+  }
+
+  .f2f-main .f2f-content-wrapper .meeting-notepad .searchBox .sorting div .form-group {
+    padding: 0;
+    margin-bottom: 10px;
+    border: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .sorting div .form-group select.select-search {
+    padding: 3px 20px;
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    color: #003964;
+    background: #fff;
+    font-weight: 400;
+    font-size: 12px;
+    margin-right: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group {
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .table-responsive .table thead tr th input {
+    margin: 0 10px;
+  }
+
+  /* Main search list */
+  .search-cards-list {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .porfile-name {
+    text-transform: capitalize;
+  }
+
+  .search-cards-list .profile-data {
+    display: flex;
+    flex: 0 0 100%;
+    flex-wrap: nowrap;
+  }
+
+  .search-cards-list .profile-btn {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-cards-list .profile-data p strong {
+    color: #a52019;
+  }
+
+  .search-cards-list .profile-data p {
+    margin-bottom: 2px;
+  }
+
+  .search-cards-list .profile-data div {
+    padding: 0;
+  }
+
+  .search-cards-list .profile-btn a.btn {
+    margin-bottom: 15px;
+  }
+
+  .profile-img img {
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
+    /* border: 1px solid #ccc; */
+  }
+
+  /* Search list end */
+  /* End */
+  /* tabbed panel end */
+  /* top section new UI */
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox {
+    width: 100%;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .map-btn {
+    padding: 20px;
+    padding-right: 10px;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .map-btn a {
+      margin-bottom: 10px;
+    }
+
+  .map-frame.text-center {
+    padding: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .banner img {
+    height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .banner {
+    height: 350px;
+  }
+
+  /* .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-tabs {
+    background: #fff;
+    border: 1px solid #d4dee6;
+    border-radius: 10px;
+} */
+  .d-flex.banner-content {
+    background-color: #fff;
+    border: 1px solid #d4dee6;
+    border-radius: 10px;
+    margin: 0;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content {
+    background: transparent;
+    border: none;
+    margin-bottom: 10px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .event-time {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+  }
+
+  .detailBox {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+  }
+
+  .expenseBox ul {
+    flex-direction: column;
+    padding-left: 10px;
+    margin-left: 10px;
+  }
+
+  .expenseBox em, .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .event-time em {
+    padding-right: 5px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .expenseBox ul {
+    margin: 0;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li {
+    width: 20%;
+  }
+
+  /* top section new UI END */
+  /* Message */
+  .dropdown .dropdown-content .dropdown-item {
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* Message End */
+  /* Modal */
+  .event-detail-modal .modal-backdrop {
+    opacity: 0.7;
+  }
+
+  /* Modal End */
+  /* Packages */
+  #Packages .table tbody th {
+    padding: 0;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+    font-size: 13px;
+  }
+
+    #Packages .table tbody th ul {
+      list-style: none;
+      padding: 0;
+    }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .map-btn a h6 {
+    margin: 0;
+  }
+
+  .event-detail-modal .manage-profile .add-profile figure {
+    width: 150px;
+    margin-left: 20px;
+  }
+
+  .event-detail-modal .manage-profile .add-profile li {
+    list-style: none;
+  }
+
+  .event-detail-modal .manage-profile .add-profile span {
+    margin-left: 20px;
+  }
+
+  /* Packages End */
+
+  /* Binaro Branding */
+  .fixed-bottom img {
+    height: 30px;
+  }
+
+  .fixed-bottom {
+    background: #fff;
+    width: 240px;
+    padding: 20px;
+  }
+
+  footer ul.footer-menu li.binaro-branding {
+    display: none;
+  }
+
+  @media screen and (max-width: 768px) {
+    .binaro-branding img {
+      height: 25px;
+      display: block;
+    }
+
+    footer ul.footer-menu li.binaro-branding {
+      display: block;
+      padding: 20px;
+    }
+  }
+  /* Binaro Branding End */
+
+  /* New changes 27 april */
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box {
+    height: 100%;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-events-header {
+    border: 1px solid #d4dee6;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box {
+    display: flex;
+    align-items: start;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box figure {
+      max-width: 130px;
+      height: 100%;
+      border-radius: 6px;
+      margin-left: 10px;
+      margin-top: 15px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content {
+      padding: 16px;
+      letter-spacing: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+    }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events > div:last-child > div {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box figure img {
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo {
+    /* margin: 0 -15px; */
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box {
+    margin: 15px;
+  }
+  /* End */

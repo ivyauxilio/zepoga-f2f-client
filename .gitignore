@@ -1,0 +1,23 @@
+.DS_Store
+node_modules/
+/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/test/unit/coverage/
+/test/e2e/reports/
+selenium-debug.log
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+/.vs/zepogaAttende/FileContentIndex
+.vs/ZepogaAttendee/FileContentIndex/fb16ebc1-e519-443e-9b41-b9151587bb2b.vsidx
+.vs/ZepogaAttendee/FileContentIndex/c3705498-60c2-4023-983d-fadc579eb52e.vsidx
+.vs/ZepogaAttendee/FileContentIndex/9a79d397-7099-40e5-bad9-68da1472ebb2.vsidx
+.vs/ZepogaAttendee/FileContentIndex/49471e1e-84c6-4a4f-adc0-75126774ce5b.vsidx
+.vs/VSWorkspaceState.json

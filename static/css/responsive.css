@@ -1,0 +1,593 @@
+/* Custom styling */
+.edit.d-flex.flex-column a {
+    color: #fff;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .chat-window .type_msg {
+    height: 140px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .chat-window .type_msg textarea {
+    height: 100%;
+}
+
+@media screen and (min-width: 1100px) {
+    #hamburger {
+        display: none;
+    }
+
+    .f2f-main .f2f-sidebar-menu {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    /* Admin Panel responsive */ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+        font-size: 1rem !important;
+    }
+
+    a, th, tr, td, span {
+        font-size: 0.8rem !important;
+        line-height: 0.8rem;
+    }
+
+    .vertical-alignment-helper::after {
+        content: "";
+        width: 100%;
+        height: 100vh;
+        background: #fff;
+        background-image: linear-gradient(236deg, #056ec5, #046ec4, #5396cb, #5396cb, #5295ca);
+        top: 0;
+        left: 0;
+        z-index: -1;
+        position: absolute;
+    }
+
+    .account-box {
+        width: 100% !important;
+        position: fixed;
+        top: 100px;
+        display: flex;
+        align-items: center;
+        vertical-align: middle;
+    }
+
+    .account .account-box figure {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+    }
+
+    .navbar-brand img {
+        width: 90px;
+    }
+
+    header {
+        padding: 0;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+        padding: 0 10px;
+        z-index: 1001;
+    }
+
+    header ul.top-menu > li {
+        padding: 11px;
+        border: none;
+    }
+
+    header ul.top-menu > li:last-child {
+        padding: 10px;
+    }
+
+    header ul.top-menu > li .dropdown a.dropdown-toggle img {
+        width: 25px;
+    }
+
+    header ul.top-menu > li .dropdown a.dropdown-toggle p {
+        margin: 0;
+        padding: 6px;
+    }
+
+    header ul.top-menu > li .dropdown a.dropdown-toggle {
+        padding-right: 10px;
+    }
+
+    header ul.top-menu > li .dropdown ul.dropdown-menu {
+        min-width: 125px;
+        left: 40px !important;
+        width: 100%;
+        top: 0 !important;
+    }
+
+    header ul.top-menu > li > a > span {
+        font-size: 0.65rem !important;
+        box-sizing: border-box;
+        padding-top: 2px;
+        padding-left: 1px;
+    }
+
+    header ul.top-menu > li .dropdown {
+        padding: 0;
+    }
+
+    .f2f-main {
+        margin: 70px 0 0;
+    }
+
+    .f2f-main .f2f-sidebar-menu {
+        overflow-x: hidden;
+        padding-top: 60px;
+        position: fixed;
+    }
+
+    .f2f-main .f2f-content-wrapper {
+        margin: 0;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .table-responsive .table thead tr th {
+        border-bottom: 2px solid #d4dee6;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .searchBox .search-bar input {
+        padding: 10px;
+        width: 85%;
+        border: 1px solid #d4dee6;
+        border-radius: 5px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .searchBox .search-bar {
+        width: 100%;
+        border: none;
+        margin: 0;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .searchBox .search-bar button.btn-search {
+        height: 42px;
+        width: 45px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .searchBox .search-bar input::placeholder {
+        font-size: 9px;
+        word-spacing: 3px;
+    }
+
+    .title {
+        padding: 0;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .searchBox h6 {
+        margin: 0;
+        padding: 10px 0;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .table-responsive .table tbody tr td:first-child {
+        display: flex;
+        border-top: none;
+        margin-bottom: -1px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .total-activity ul li {
+        overflow: hidden;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .total-activity ul li h6 {
+        height: 100%;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .graphBox .tab-content .graph {
+        overflow-x: scroll;
+    }
+
+    .account-box.register-box {
+        padding: 20px 10px;
+    }
+
+    footer ul.footer-menu {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    footer ul.footer-menu li {
+        padding: 0;
+    }
+
+    /*     attendees panel  */
+    .f2f-wrapper.attendees-panel .f2f-sidebar-menu {
+        top: 1px;
+        padding: 10px;
+        margin: 70px 0 0;
+        width: 250px;
+        height: 100%;
+        /* visibility: hidden; */
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-page-bar ul.breadcrumb li {
+        display: inline-block;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-info ul {
+        display: flex;
+    }
+
+    .f2f-wrapper.attendees-panel .f2f-main {
+        padding: 0;
+        margin: 0;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main {
+        padding: 0;
+        margin: 30px 10px 10px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .messagebox {
+        margin: 0;
+        padding: 70px 0 0 0;
+        width: 100%;
+        display: block;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .chat-window .box-header {
+        height: auto;
+        padding: 10px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .attendees-panel header ul.top-menu > li .dropdown ul.dropdown-menu {
+        left: auto !important;
+        width: max-content !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .row > .p-r-0 {
+        padding: 0;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account {
+        margin: 0;
+        width: 100%;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info {
+        display: flex;
+    }
+
+    /* attendees manage profile */
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit {
+        float: none;
+        display: flex;
+        margin-top: 54px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content {
+        width: 100%;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-img {
+        margin-right: 20px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content input, .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content li {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content input::placeholder {
+        font-size: 14px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul li {
+        padding: 0;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul li select {
+        border-radius: 5px;
+        width: 50%;
+    }
+
+    /*   Attende Team   */
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox {
+        padding: 10px;
+        margin-top: 100px;
+    }
+
+    /* Attende Manage company profile */
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile {
+        padding: 0 10px;
+        margin-top: 30px;
+    }
+
+    /* Main bottom bar */
+    .account .bottom-bar {
+        visibility: hidden;
+    }
+
+    /* Attendee Event detail 4-jul */
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox {
+        float: none;
+        width: 100%;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul {
+        /* display: flex; */
+        /* flex-direction: column; */
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li {
+        width: 100%;
+        padding-bottom: 10px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li i {
+        width: 40px;
+        text-align: center !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox::before {
+        display: none !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox::after {
+        display: none !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox::after {
+        display: none !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox > div:nth-child(odd) {
+        background: #eee;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox {
+        padding: 10px 0 !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox > div {
+        padding: 10px !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .dates {
+        margin-left: 10px !important;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox:not(:last-child) {
+        border-bottom: 1px solid #ccc !important;
+    }
+
+    .panelist-main {
+        display: block !important;
+    }
+
+    .panelist {
+        left: 35px !important;
+    }
+}
+
+/* Attendee new responsive */
+@media only screen and (max-width: 1440px) {
+    body {
+        font-size: 14px !important;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    a {
+        font-size: 1em;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.714em;
+    }
+
+    h3 {
+        font-size: 1.571em;
+    }
+
+    h4 {
+        font-size: 1.429em;
+    }
+
+    h5 {
+        font-size: 1.286em;
+    }
+
+    h6 {
+        font-size: 1.143em;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox .row input.btn {
+        padding: 5px 15px
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs.event-tabs .tab-content .delegatesBox .searchBox h4 {
+        color: #fff;
+        margin: 0;
+        font-size: 13px;
+        padding-left: 10px;
+    }
+
+  .bookmark .row.bookmark-contnet div h3 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1em;
+    line-height: 1.2em;
+    color: #646464;
+    margin-bottom: 1em;
+  }
+
+    .row.bookmark-contnet .row.bookmark-remove a.btn.btn-outline-primary {
+        padding: 0;
+        margin-top: 10px;
+        font-size: 1em;
+    }
+
+    .row.bookmark-contnet .row.bookmark-remove a.btn.btn-link {
+        font-size: 1em;
+    }
+
+    .bookmark div#Company .row.bookmark-contnet div h3 {
+        width: max-content;
+    }
+
+    .bookmark .row div p strong {
+        font-size: 1em;
+    }
+
+    .bookmark .bookmark-suggessions div.sb-user-card div {
+        padding: 10px;
+        padding-top: 0;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li {
+        min-width: 200px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-tabs .tab-content .itineraryBox .contentBox ul li h6 {
+        word-wrap: break-word;word-break: break-word;
+    }
+}
+
+/* Attendee end */
+/*=========== Attendee Panel New responsive ==*/
+@media only screen and (max-width: 780px){
+    ul#requst-box-content-inner li {
+        width: 100%;
+        text-align: center;
+        margin: 10px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .tab-content #Recieved.tab-pane, .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .tab-content #Sent.tab-pane {
+        overflow-x: scroll;
+        padding-left: 10px;
+    }
+    
+    .f2f-content-wrapper {
+        margin-top: 65px !important;
+    }
+
+    .f2f-main .f2f-content-wrapper {
+        margin-top: 80px !important;
+    }
+
+    .f2f-wrapper.attendees-panel .f2f-sidebar-menu {
+        top: 1px;
+        padding: 10px;
+        margin: 70px 0 0;
+        width: 250px;
+        height: 100%;
+        display: none;
+        /* visibility: hidden; */
+        z-index: 1000;
+    }
+    
+    /* Request box */
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box #Sent .table, .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box #Recieved .table, .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box #accepted .table {
+        margin-left: -20px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box #accepted .table {
+        margin-top: 10px;
+    }
+
+    /* My account */
+    .my-account .account-form form.formBox .user-img {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    
+    .my-account .account-form form.formBox .user-img .custom-file {
+        margin: 0;
+        height: 20px;
+        width: 45%;
+    }
+    
+    .my-account .account-form .edit.d-flex.flex-column {
+        justify-content: center;
+        align-items: center;
+        flex-direction: row !important;
+    }
+    
+    .my-account .account-form .edit.d-flex.flex-column .btn {
+        margin: 0 5px 0 5px !important;
+    }
+
+    /* company profile */
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .banner img {
+        object-fit: contain;
+        object-position: top;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .banner {
+        height: 150px;
+        overflow: hidden;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-info > ul > li {
+        position: relative;
+        padding-right: 5px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-info > ul > li a {
+        display: flex;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .company-details .company-content .companyBox .company-info > ul > li a em {
+        padding-right: 5px;
+    }
+    
+    /* Manage company profile */
+    .f2f-main .f2f-content-wrapper .f2f-content-main .coverBox .add-logo {
+        top: -40px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .coverBox .add-logo figure img {
+        object-fit: contain;
+        height: 100%;
+        width: 100%;
+        position: relative !important;
+        bottom: 0px !important;
+        top: 60px;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .coverBox .add-logo .custom-file {
+        display: block;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+    
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .coverBox {
+        position: relative;
+    }
+    
+    .f2f-main .f2f-content-wrapper .f2f-content-main .coverBox .add-logo figure {
+        overflow: hidden;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+    }
+    
+
+}
+/* New Responsive end */

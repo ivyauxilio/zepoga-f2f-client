@@ -1,0 +1,1587 @@
+input::placeholder, h2 {
+  color: #a7a7a7 !important;
+}
+
+
+header.header-two {
+  visibility: hidden;
+}
+
+section.profile-completion {
+  margin: 0;
+}
+
+.error {
+  color: red;
+}
+
+.attendees-panel header ul.top-menu > li .dropdown ul.dropdown-menu {
+  width: 240px;
+}
+
+  .attendees-panel header ul.top-menu > li .dropdown ul.dropdown-menu li a {
+    padding: 12px 15px;
+  }
+
+.account.account-verification {
+}
+
+  .account.account-verification .account-box p {
+    margin: 0 0 30px;
+  }
+
+
+  .account.account-verification .account-box .formBox .form-group ul li input.form-control {
+    padding: 8px;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 18px;
+  }
+
+  .account.account-verification .account-box.register-box {
+    width: 960px;
+    text-align: left;
+    padding: 25px 30px 0;
+    margin-top: 109px;
+  }
+
+    .account.account-verification .account-box.register-box figure {
+      left: 43%;
+    }
+
+    .account.account-verification .account-box.register-box h4 {
+      margin: 0 0 8px;
+    }
+
+    .account.account-verification .account-box.register-box p {
+      margin: 0 0 16px;
+    }
+
+    .account.account-verification .account-box.register-box .formBox .form-group {
+      margin: 0 0 24px;
+    }
+
+.account .account-box .formBox .form-group .form-control.user-lnk {
+  background: url(../images/user-icon.png);
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+}
+
+.account .account-box .formBox .form-group .form-control.phone-lnk {
+  background: url(../images/phone-icon-2.png);
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+}
+
+.account .account-box .formBox .form-group .form-control.flag-lnk {
+  background: url(../images/flag-icon-2.png);
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+}
+
+.account.account-verification .account-box.register-box .formBox .form-group select.select-search {
+  background-color: #fff !important;
+  color: #a52019;
+  border: 1px solid #d4dee6;
+  border-radius: 4px;
+  padding: 14px 20px 14px 48px;
+  font-size: 14px;
+  background: url(../images/flag-icon-2.png);
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+  /*-webkit-appearance: none;*/
+  outline: none;
+  width: 100%;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+/*.account.account-verification .account-box.register-box .formBox .form-group select.select-search::before {
+          content: "";
+          background-image: url(../images/flag-icon-2.png);
+          background-repeat: no-repeat; 
+          background-position: left 16px center;
+          background-size: 10% 100%;
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 15px;
+          height: 21px;
+          z-index: 99999;
+      }*/
+.attendees-panel {
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main {
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox {
+      padding: 24px 0 0;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .searchBox h6 {
+        float: right;
+      }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li figure {
+      width: 60px;
+      height: auto;
+      margin: 0 16px 0 0;
+    }
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li figure img {
+  border-radius: initial;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li .thumb-content h5 {
+  width: 100%;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li .thumb-content ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li .thumb-content ol li {
+    border: none;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li .thumb-content ol li p {
+      color: #7e838d;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 500;
+      min-width: 120px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .messagebox .chat-list-sidebar .tabBox .tab-content .meeting-notepad ul li .thumb-content ol li span {
+      color: #354052;
+      font-size: 12px;
+      font-weight: 600;
+      float: left;
+    }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .invited-box {
+  min-width: 55%;
+  display: inline-block;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .invited-box ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    background: #f1f5f8;
+    border: 1px solid #d4dee6;
+    border-radius: 4px;
+    text-align: center;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .invited-box ul li {
+      color: #354052;
+      font-size: 14px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0;
+      padding: 10px 22px;
+      border-right: 1px solid #d4dee6;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details.event-details .company-content .company-info .invited-box ul li span {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 0 0 0 8px;
+      }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 4px;
+  margin: 0 0 30px;
+  letter-spacing: 0;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider {
+    position: relative;
+    background: url(../images/package-slider-bg-img.png);
+    background-size: 100% 100%;
+    text-align: center;
+    border-radius: 4px 4px 0 0;
+    /* height: 120px; */
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider .bronze {
+      position: relative;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, 0);
+      background: #fff;
+      border-radius: 0 0 7px 6px;
+      min-width: 160px;
+      padding: 8px 0;
+      width: 50%;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider .bronze p {
+        margin: 0;
+        color: #3e3e3e;
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 12px;
+        letter-spacing: 1px;
+      }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider .slick-slider .package-slider-content {
+      padding: 56px 0 16px;
+      color: #fff;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider .slick-slider .package-slider-content h1 {
+        font-size: 35px;
+        font-weight: 600;
+        margin: 0 0 4px;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include .package-slider .slick-slider .package-slider-content p {
+        font-size: 14px;
+        font-weight: 300;
+        margin: 0;
+      }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include-content {
+  padding: 24px;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include-content h6 {
+    color: #354052;
+    margin: 0 0 16px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include-content ul {
+    list-style: none;
+    padding: 0;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .package-include-content ul li {
+      background: url(../images/check-icon-2.png);
+      background-repeat: no-repeat;
+      background-position: left top 4px;
+      font-size: 14px;
+      font-weight: 400;
+      padding: 0 0 8px 24px;
+    }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .enquiry-form {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 4px;
+  margin: 0 0 30px;
+  letter-spacing: 0;
+  padding: 24px;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .enquiry-form h6 {
+    color: #354052;
+    margin: 0 0 16px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .enquiry-form .formBox .form-group {
+    margin: 0 0 12px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .enquiry-form .formBox .form-group .form-control {
+      border: 1px solid #d4dee6;
+      background: #f1f5f8;
+      border-radius: 4px;
+      outline: none;
+      padding: 12px 20px;
+      height: auto;
+      width: 100%;
+      color: #a52019;
+      font-size: 12px;
+      font-weight: 400;
+      outline: none;
+      box-shadow: none;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .enquiry-form .formBox .form-group textarea.form-control {
+      height: 104px;
+      resize: none;
+    }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .meeting-calendar {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 4px;
+  margin: 0 0 30px;
+  letter-spacing: 0;
+  padding: 24px;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .company-details .meeting-calendar h6 {
+    color: #354052;
+    margin: 0 0 24px;
+  }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 6px;
+  margin: 0 0 30px;
+  display: inline-block;
+  width: 100%;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box > figure {
+    float: left;
+    width: 330px;
+    height: 242px;
+    margin: 0 30px 0 0;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content {
+    float: left;
+    width: calc(100% - 373px);
+    padding: 20px 0 8px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content h5 {
+      color: #354052;
+      letter-spacing: 0;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content p {
+      color: #8e8e98;
+      font-size: 14px;
+      font-weight: 300;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .invited-box {
+      min-width: 40%;
+      display: inline-block;
+      margin: 0 0 20px;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .invited-box ul {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        background: #f1f5f8;
+        border: 1px solid #d4dee6;
+        border-radius: 4px;
+        text-align: center;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .invited-box ul li {
+          color: #354052;
+          font-size: 14px;
+          font-weight: 400;
+          text-transform: uppercase;
+          letter-spacing: 0;
+          padding: 10px 22px;
+          border-right: 1px solid #d4dee6;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .invited-box ul li:last-child {
+            border: none;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .invited-box ul li span {
+            font-size: 15px;
+            font-weight: 500;
+            padding: 0 0 0 8px;
+          }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box {
+      display: inline-block;
+      min-width: 55%;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box ul {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box ul li {
+          width: 100%;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box ul li figure {
+            float: left;
+            margin: 4px 12px 16px 0;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box ul li p {
+            color: #7e838d;
+            text-transform: uppercase;
+            font-size: 14px;
+            font-weight: 400;
+            margin: 0;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content .venue-box ul li h6 {
+            color: #354052;
+            font-size: 15px;
+          }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companiesBox .new-events .new-events-box .content > a.btn-custom {
+      float: right;
+      padding: 10px 16px;
+    }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile {
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile {
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul {
+      display: flex;
+      list-style: none;
+      margin: 8px 0 32px;
+      padding: 0;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li {
+        padding: 0 20px 0 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li a {
+          display: inline-block;
+          background: #017edd;
+          color: #fff;
+          border-radius: 6px;
+          font-size: 12px;
+          text-decoration: none;
+          transition: all 0.5s;
+          width: 113px;
+          height: 108px;
+          text-align: center;
+          padding: 16px 8px;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li a p {
+            font-size: 12px;
+            font-weight: 400;
+            margin: 6px 0 0;
+            letter-spacing: 0;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li a:hover {
+            background: #a52019;
+          }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li figure {
+          margin: 0;
+          border-radius: 10px;
+          width: 113px;
+          height: 108px;
+          background-color: #247edd;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-profile ul li figure img {
+            border-radius: 8px;
+          }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .coverBox {
+    margin: 0 0 32px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-company {
+    border: 1px solid #d4dee6;
+    background: #fff;
+    border-radius: 4px;
+    padding: 10px;
+    padding-top: 50px;
+    margin: 0 0 32px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-company h5 {
+      margin: 0 0 16px;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .companies-profile .add-company .formBox .form-group textarea.form-control {
+      resize: none;
+      height: 140px;
+      overflow: auto;
+    }
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group.custom-control {
+  padding: 0 0 0 32px;
+}
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group.custom-control .custom-control-input {
+    width: 20px;
+    height: 20px;
+  }
+
+  .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group.custom-control label {
+    font-weight: 500;
+    margin: 0;
+  }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group.custom-control label::before {
+      border: 1px solid #d4dee6;
+      border-radius: 2px;
+      width: 20px;
+      height: 20px;
+      top: 2px;
+      left: -32px;
+    }
+
+    .f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group.custom-control label::after {
+      left: -32px;
+      width: 20px;
+      height: 20px;
+      top: 2px;
+    }
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .form-control.whatsapp {
+  background: url(../images/whatsapp-icon.png);
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  padding: 5px 5px 5px 50px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .form-control.wechat {
+  background: url(../images/we-chat-icon.png);
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  padding: 5px 5px 5px 50px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .form-control.micr-team {
+  background: url(../images/microsoft-teams-icon.png);
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  padding: 5px 5px 5px 50px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .form-control.linkedin {
+  background: url(../images/linkedIn-icon.png);
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  padding: 5px 5px 5px 50px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .form-control.facebook {
+  background: url(../images/facebook-icon-2.png);
+  background-repeat: no-repeat;
+  background-position: left 16px center;
+  padding: 18px 20px 18px 64px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .companies-profile .formBox .form-group .form-control.facebook {
+  padding: 5px 5px 5px 50px;
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events {
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events h4 {
+    margin: 0;
+    font-size: 24px;
+    color: #354052;
+    display: inline-block;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events > a {
+    float: right;
+    color: #017edd;
+    font-size: 16px;
+    letter-spacing: 0;
+    text-decoration: none;
+    margin: 12px 0;
+    transition: all 0.5s;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events > a:hover {
+      color: #a52019;
+    }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box {
+    border: 1px solid #d4dee6;
+    background: #fff;
+    margin: 0 0 32px;
+    border-radius: 6px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box figure {
+      background: #f1f5f8;
+      border-radius: 6px 6px 0 0;
+      text-align: center;
+      margin: 0;
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content {
+      padding: 16px;
+      letter-spacing: 0;
+      width: 100%;
+      height: 300px;
+      overflow-y: scroll;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content p {
+        color: #f05352;
+        font-size: 14px;
+        font-weight: 400;
+        margin: 0 0 8px;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content h6 {
+        color: #354052;
+        margin: 0 0 12px;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content h6 a {
+          color: #354052;
+          text-decoration: none;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content h6 a:hover {
+            color: #017edd;
+          }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content ul {
+        display: flex;
+        list-style: none;
+        margin: 0 0 12px;
+        padding: 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content ul li {
+          padding: 0 16px 0 0;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content ul li figure {
+            margin: 0;
+            border-radius: 6px;
+            width: 35px;
+            height: 35px;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content ul li a {
+            display: inline-block;
+            background: #017edd;
+            color: #fff;
+            border-radius: 6px;
+            font-size: 12px;
+            text-decoration: none;
+            transition: all 0.5s;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            text-align: center;
+          }
+
+            .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content ul li a:hover {
+              background: #a52019;
+            }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .upcoming-events .upcoming-event-box .content span {
+        color: #8e8e98;
+        font-size: 13px;
+        font-weight: 300;
+      }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box h4 {
+  display: inline-block;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box > a {
+  float: right;
+  color: #017edd;
+  font-size: 16px;
+  letter-spacing: 0;
+  text-decoration: none;
+  margin: 24px 32px 8px 0;
+  transition: all 0.5s;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box > a:hover {
+    color: #a52019;
+  }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .reqst-table {
+  height: 360px;
+  overflow-y: scroll;
+  margin-top: 10px;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 4px;
+  display: inline-block;
+  width: 100%;
+  height: 483px;
+  overflow-y: scroll;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box h4 {
+    display: inline-block;
+    margin: 0;
+    font-size: 24px;
+    color: #354052;
+    padding: 10px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box > a {
+    float: right;
+    color: #017edd;
+    font-size: 16px;
+    letter-spacing: 0;
+    text-decoration: none;
+    margin: 24px 32px 8px 0;
+    transition: all 0.5s;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box > a:hover {
+      color: #a52019;
+    }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li {
+      border-bottom: 1px solid #d4dee6;
+      padding: 10px;
+      /*display: inline-block;*/
+      float: left;
+      width: 100%;
+      letter-spacing: 0;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li:last-child {
+        border: none;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li figure {
+        float: left;
+        margin: 0 16px 0 0;
+        border-radius: 4px;
+        width: 44px;
+        height: 44px;
+        background: #d4dee6;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content {
+        float: left;
+        width: 100%;
+        background: #f7f7f7;
+        padding: 10px;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content h6 {
+          color: #000000;
+          margin: 0 0 4px;
+          width: 100%;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content h6 span {
+            color: #666e7a;
+            font-size: 12px;
+            padding: 0 0 0 8px;
+          }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content p {
+          margin: 0;
+          color: #666e7a;
+          font-size: 14px;
+          font-weight: 400;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content p a {
+            color: #017edd;
+            letter-spacing: 0;
+            text-decoration: none;
+            margin: 0 0 0 8px;
+            transition: all 0.5s;
+          }
+
+            .attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .announcements-box ul li .content p a:hover {
+              text-decoration: underline;
+            }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .my-account {
+  background: #fff;
+  border: 1px solid #d4dee6;
+  border-radius: 8px;
+  margin: 16px auto;
+  width: 80%;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info {
+    border-bottom: 1px solid #d4dee6;
+    padding: 32px;
+    display: inline-block;
+    width: 100%;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-img {
+      float: left;
+      width: 181px;
+      height: 181px;
+      margin: 0 24px 0 0;
+    }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content {
+      float: left;
+      width: calc(100% - 205px);
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit {
+        float: right;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit a {
+          font-size: 12px;
+          padding: 10px 16px;
+          border: 1px solid #21bb39;
+          color: #21bb39;
+          text-decoration: none;
+          border-radius: 4px;
+          display: inline-block;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit a:hover {
+            background: #21bb39;
+            color: #fff;
+          }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit .delt {
+          border-color: #fe5c41;
+          color: #fe5c41;
+          margin: 0 0 0 16px;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content .edit .delt:hover {
+            background: #fe5c41;
+            color: #fff;
+          }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content h4 {
+        color: #a52019;
+        font-size: 24px;
+        font-weight: 600;
+        letter-spacing: 0;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        float: left;
+        width: 100%;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul li {
+          font-size: 14px;
+          padding: 0 0 2px;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul li p {
+            margin: 0;
+            display: inline-block;
+            color: #414146;
+            font-weight: 500;
+            min-width: 20%;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-info .user-content ul li span {
+            color: #8e8e98;
+            font-weight: 400;
+          }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .my-account .account-form {
+    padding: 24px 32px 8px;
+  }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile {
+  margin: 10px auto;
+  width: 80%;
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile {
+    display: flex;
+    list-style: none;
+    margin: 0px 0 10px;
+    padding: 0;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li {
+      padding: 0 20px 0 0;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li a {
+        display: inline-block;
+        background: #017edd;
+        color: #fff;
+        border-radius: 6px;
+        font-size: 12px;
+        text-decoration: none;
+        transition: all 0.5s;
+        width: 113px;
+        height: 125px;
+        text-align: center;
+        padding: 32px 8px 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li a:hover {
+          background: #a52019;
+        }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li a p {
+          font-size: 12px;
+          font-weight: 400;
+          margin: 6px 0 0;
+          letter-spacing: 0;
+        }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li figure {
+        margin: 0;
+        border-radius: 10px;
+        width: 113px;
+        height: 125px;
+        background-color: #247edd;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li figure.active {
+          padding: 4px;
+        }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .manage-profile ul.add-profile li figure img {
+          border-radius: 8px;
+        }
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page {
+}
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .searchBox {
+    padding: 24px 0 0;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .title {
+    padding: 16px 0 8px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .title h6 {
+      margin: 0;
+    }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox {
+    border: 1px solid #d4dee6;
+    border-bottom: none;
+    background: #fff;
+    padding: 24px 24px;
+    width: 100%;
+    float: left;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox .custom-control {
+      padding: 0 0 0 32px;
+      float: left;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox .custom-control .custom-control-input {
+        width: 20px;
+        height: 20px;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox .custom-control label {
+        font-weight: 500;
+        margin: 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox .custom-control label::before {
+          border: 1px solid #d4dee6;
+          border-radius: 2px;
+          width: 20px;
+          height: 20px;
+          top: 2px;
+          left: -32px;
+        }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox .custom-control label::after {
+          left: -32px;
+          width: 20px;
+          height: 20px;
+          top: 2px;
+        }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul {
+      list-style: none;
+      display: flex;
+      padding: 0;
+      margin: 0;
+      float: right;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li {
+        padding: 0 0 0 40px;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a {
+          color: #017edd;
+          font-size: 14px;
+          letter-spacing: 0;
+        }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a.accept {
+            color: #79c813;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a.reject {
+            color: #fe5c41;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a.cancel {
+            color: #5e5e5e;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a.print {
+            color: #017edd;
+          }
+
+          .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .selectBox ul li a.download {
+            color: #33d0ae;
+          }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table thead tr th {
+    font-size: 13px;
+    letter-spacing: 0;
+    padding: 10px 24px;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr:nth-of-type(odd) {
+    background: #f7f9fa;
+  }
+
+  .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td {
+    font-size: 14px;
+    padding: 16px 24px;
+  }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td .custom-control {
+      padding: 0 0 0 24px;
+      float: left;
+    }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td .custom-control .custom-control-input {
+        width: 16px;
+        height: 16px;
+      }
+
+      .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td .custom-control label {
+        font-weight: 500;
+        margin: 0;
+      }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td .custom-control label::before {
+          border: 1px solid #d4dee6;
+          border-radius: 2px;
+          width: 16px;
+          height: 16px;
+          top: 2px;
+          left: -24px;
+        }
+
+        .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td .custom-control label::after {
+          left: -24px;
+          width: 16px;
+          height: 16px;
+          top: 2px;
+        }
+
+    .attendees-panel .f2f-content-wrapper .f2f-content-main .event-schedule-page .table-responsive .table tbody tr td.mesg a {
+      display: inline-block;
+      background: #fff;
+      border: 1px solid #d4dee6;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      line-height: 45px;
+    }
+
+.book-meeting-modal {
+  /*display: inline-block;
+          position: relative;*/
+}
+
+  .book-meeting-modal .vertical-alignment-helper {
+    display: table;
+    height: 100%;
+    width: 100%;
+  }
+
+    .book-meeting-modal .vertical-alignment-helper .vertical-align-center {
+      display: table-cell;
+      vertical-align: middle;
+    }
+
+  .book-meeting-modal .modal-dialog {
+    max-width: 750px;
+    width: 750px;
+  }
+
+    .book-meeting-modal .modal-dialog .modal-content {
+      border-radius: 8px;
+      box-shadow: none;
+    }
+
+      .book-meeting-modal .modal-dialog .modal-content .modal-header .modal-title {
+        display: inline-block;
+        text-align: center;
+        width: 100%;
+        color: #354052;
+        font-size: 18px;
+        letter-spacing: 0;
+      }
+
+      .book-meeting-modal .modal-dialog .modal-content .modal-body {
+        padding: 0;
+        background: #f5f7f9;
+        border-radius: 0 0 10px 10px;
+      }
+
+        .book-meeting-modal .modal-dialog .modal-content .modal-body .calendar-container {
+          float: left;
+          width: 510px;
+          padding: 24px 16px 0;
+          background: #ffffff;
+          border-radius: 0 0 0 8px;
+        }
+
+        .book-meeting-modal .modal-dialog .modal-content .modal-body .form-time {
+          float: left;
+          width: calc(100% - 510px);
+          padding: 24px 16px;
+        }
+
+          .book-meeting-modal .modal-dialog .modal-content .modal-body .form-time .form-group {
+            margin: 0 0 16px;
+          }
+
+            .book-meeting-modal .modal-dialog .modal-content .modal-body .form-time .form-group label {
+              color: #a52019;
+              font-weight: 500;
+              margin: 0 0 4px;
+              display: block;
+              font-size: 12px;
+            }
+
+            .book-meeting-modal .modal-dialog .modal-content .modal-body .form-time .form-group select.select-search {
+              background-color: #fff !important;
+              color: #a52019;
+              border: 1px solid #d4dee6;
+              border-radius: 4px;
+              padding: 10px 16px;
+              font-size: 12px;
+              background: url(../images/serarch-dropdown-icon.png);
+              background-repeat: no-repeat;
+              background-position: right 8px center;
+              -webkit-appearance: none;
+              outline: none;
+              width: 100%;
+              letter-spacing: 1px;
+            }
+
+            .book-meeting-modal .modal-dialog .modal-content .modal-body .form-time .form-group .btn-custom {
+              font-size: 14px;
+            }
+
+header.header-two {
+  padding: 20px 15px;
+}
+
+footer.footer-two {
+  position: fixed;
+  bottom: 0;
+}
+
+.profile-completion {
+  margin: 92px 0 70px;
+}
+
+  .profile-completion .profile-completion-process {
+    padding: 24px 0;
+  }
+
+    .profile-completion .profile-completion-process h4 {
+      margin: 0 0 16px;
+      letter-spacing: 0;
+    }
+
+    .profile-completion .profile-completion-process .profile-completion-process-box {
+      background: #f7f9fb;
+      border: 1px solid #d4dee6;
+      padding: 16px;
+    }
+
+      .profile-completion .profile-completion-process .profile-completion-process-box .tab-content {
+      }
+
+        .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .progress-box {
+          display: inline-block;
+          width: 100%;
+          padding: 16px 0 40px;
+        }
+
+          .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .progress-box .progress {
+            width: 330px;
+            float: left;
+            margin: 0 16px 0 0;
+            background: #f1f5f8;
+            border: 1px solid #e6eaee;
+            border-radius: 24px;
+            height: 10px;
+          }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .progress-box .progress .progress-bar {
+              background: #017edd;
+            }
+
+        .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo {
+          background: #fff;
+          border: 1px solid #d4dee6;
+          border-radius: 4px;
+          width: 136px;
+          height: 136px;
+          text-align: center;
+          padding: 10px;
+          position: relative;
+        }
+
+          .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo figure {
+            width: 100%;
+            height: 71px;
+            margin: 0 0 8px;
+            position: relative;
+          }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo figure img {
+              position: absolute;
+              left: 50%;
+              top: 50%;
+              transform: translate(-50%, -50%);
+            }
+
+          .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo .custom-file {
+            color: #017edd;
+            font-size: 12px;
+            display: inline-block;
+            width: 100%;
+            text-decoration: none;
+            height: auto;
+          }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo .custom-file label.custom-file-label {
+              position: absolute;
+              top: 0;
+              right: 0;
+              left: 0;
+              z-index: 33;
+              margin: 0;
+              border: 1px solid #d4dee6;
+              border-radius: 4px;
+              padding: 8px 4px 8px 21px;
+              height: auto;
+              outline: none;
+              color: #017edd;
+              font-size: 12px;
+              font-weight: 500;
+              box-shadow: none;
+              cursor: pointer;
+              background: #ffffff;
+              letter-spacing: 0;
+            }
+
+              .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo .custom-file label.custom-file-label:before {
+                content: "";
+                background-image: url(../images/camera-icon.png);
+                background-position: center center;
+                background-repeat: no-repeat;
+                background-color: transparent;
+                border: none;
+                border-radius: 0;
+                position: absolute;
+                top: 0px;
+                left: 4px;
+                bottom: 0;
+                z-index: 999;
+                cursor: pointer;
+                width: 14px;
+              }
+
+              .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo .custom-file label.custom-file-label:after {
+                display: none;
+              }
+
+              .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .add-logo .custom-file label.custom-file-label:hover {
+                background: #e5ebef;
+              }
+
+        .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox {
+          padding: 24px 16px 0;
+        }
+
+          .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group {
+            margin: 0 0 30px;
+          }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group label {
+              color: #a52019;
+              font-weight: 600;
+              margin: 0 0 12px;
+              display: block;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group .form-control {
+              border: 1px solid #d4dee6;
+              background: #fff;
+              border-radius: 4px;
+              outline: none;
+              padding: 18px 20px;
+              height: auto;
+              width: 100%;
+              color: #a52019;
+              font-size: 14px;
+              font-weight: 400;
+              outline: none;
+              box-shadow: none;
+              letter-spacing: 1px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group input.form-control::placeholder {
+              color: #a52019;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group select.select-search {
+              background-color: #fff !important;
+              color: #a52019;
+              border: 1px solid #d4dee6;
+              border-radius: 4px;
+              padding: 18px 20px;
+              font-size: 14px;
+              background: url(../images/serarch-dropdown-icon.png);
+              background-repeat: no-repeat;
+              background-position: right 14px center;
+              -webkit-appearance: none;
+              outline: none;
+              width: 100%;
+              letter-spacing: 1px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group .form-control.whatsapp {
+              background: url(../images/whatsapp-icon.png);
+              background-repeat: no-repeat;
+              background-position: left 16px center;
+              padding: 18px 20px 18px 64px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group .form-control.wechat {
+              background: url(../images/we-chat-icon.png);
+              background-repeat: no-repeat;
+              background-position: left 16px center;
+              padding: 18px 20px 18px 64px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group .form-control.micr-team {
+              background: url(../images/microsoft-teams-icon.png);
+              background-repeat: no-repeat;
+              background-position: left 16px center;
+              padding: 18px 20px 18px 64px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group .form-control.linkedin {
+              background: url(../images/linkedIn-icon.png);
+              background-repeat: no-repeat;
+              background-position: left 16px center;
+              padding: 18px 20px 18px 64px;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group textarea.form-control {
+              resize: none;
+              height: 140px;
+              overflow: auto;
+            }
+
+            .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group a.btn-custom {
+              background: #fff;
+              border: 1px solid #017edd;
+              color: #017edd;
+              box-shadow: none;
+              border-radius: 4px;
+              font-size: 16px;
+              font-weight: 500;
+              text-transform: none;
+              min-width: 132px;
+              padding: 10px 8px;
+              transition: all 0.5s;
+              display: inline-block;
+              text-align: center;
+              text-decoration: none;
+              margin: 0 24px 0 0;
+            }
+
+              .profile-completion .profile-completion-process .profile-completion-process-box .tab-content .formBox .form-group a.btn-custom:hover {
+                box-shadow: none;
+                background: #017edd;
+                color: #fff;
+              }
+
+/*     meeting requests */
+div#requst-box-content {
+  padding: 10px;
+}
+
+ul#requst-box-content-inner {
+  width: 100%;
+  background: #017edd;
+  padding: 10px 0;
+  border-radius: 5px;
+}
+
+  ul#requst-box-content-inner li a.active {
+    background: #a52019;
+  }
+
+  ul#requst-box-content-inner li a {
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    color: #fff;
+    text-decoration: none;
+  }
+
+.sub-table ul#requst-box-content-inner {
+  width: 100%;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border-radius: 0;
+}
+
+  .sub-table ul#requst-box-content-inner li a.active {
+    border-bottom: 5px solid #017edd;
+    color: #a52019;
+    background: #ffffff;
+    border-radius: 0;
+  }
+
+  .sub-table ul#requst-box-content-inner li a {
+    color: #a52019;
+    text-decoration: none;
+    padding: 5PX;
+  }
+
+div#rejected, div#accepted {
+  margin-top: 10px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .sub-table .table thead {
+  border: 2px solid #eee;
+  background: #eee;
+  margin-top: 10px;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .sub-table .table tbody {
+  border-bottom: 1px solid #eee;
+}
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .table tbody tr td {
+  padding: 10px;
+  font-size: 1em;
+}
+
+.attendees-panel .f2f-content-wrapper .f2f-content-main .dashboard-page .columTwo .requst-box .reqst-table tbody {
+  border-bottom: 1px solid #d4dee6;
+}
+
+.upcoming-events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 20px 10px 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+  .upcoming-events-header h4 {
+    margin: 0;
+  }
+
+/* meeting request end */
+/* Manage profile */
+.edit.d-flex.flex-column div {
+  width: 50%;
+}
+
+.edit.d-flex.flex-column {
+  align-items: end;
+}
+
+.user-img {
+  margin-bottom: 30px;
+}
+
+  .user-img img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+  }
+
+  .user-img .custom-file {
+    width: 40%;
+    height: 60px;
+    padding: 0;
+    margin-left: 20px;
+  }
+
+.f2f-main .f2f-content-wrapper .f2f-content-main .formBox .form-group .user-img .custom-file label.custom-file-label {
+  padding: 10px;
+}
+
+/* Manage profile end */
+
+/*=========== Responsive css open ===========*/
+@media (max-width: 1440px) {
+  .account.account-verification .account-box.register-box {
+    padding: 48px 30px 0;
+  }
+
+  .account .account-box figure {
+    width: 130px;
+    height: 130px;
+    line-height: 130px;
+  }
+
+  .account.account-verification .account-box.register-box .formBox .form-group {
+    margin: 0 0 16px;
+  }
+
+    .account.account-verification .account-box.register-box .formBox .form-group label {
+      margin: 0 0 8px;
+    }
+
+    .account.account-verification .account-box.register-box .formBox .form-group .form-control {
+      padding: 14px 20px 14px 48px;
+    }
+}
